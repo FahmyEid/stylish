@@ -14,7 +14,7 @@ class CategaryItem extends StatelessWidget {
       children: [
         CircleAvatar(radius: 28.r, child: Image.asset(categaryModel.image)),
         verticalSpace(4),
-        Text(categaryModel.title, style: AppTextStyle.font10regular),
+        Text(categaryModel.title, style: AppTextStyle.font12regularBlack),
       ],
     );
   }

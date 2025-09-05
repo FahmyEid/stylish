@@ -108,13 +108,6 @@ static TextStyle font36ExtraBold = TextStyle(
     fontFamily: AppFonts.montserrat,
 
   );
-  static TextStyle font10regular = TextStyle(
-    fontSize:12.sp,
-    fontWeight: FontWeightHelper.regular,
-    color: AppColors.blackColor,
-    fontFamily: AppFonts.montserrat,
-
-  );
   static TextStyle font20BoldWhite = TextStyle(
     fontSize:20.sp,
     fontWeight: FontWeightHelper.bold,
@@ -136,5 +129,63 @@ static TextStyle font36ExtraBold = TextStyle(
     color: AppColors.whiteColor,
     fontFamily: AppFonts.montserrat,
 
+  );
+   static TextStyle font12regularBlack = TextStyle(
+    fontSize:12.sp,
+    fontWeight: FontWeightHelper.regular,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+
+
+  );
+  static TextStyle font16medium = TextStyle(
+    fontSize:16.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: AppColors.whiteColor,
+    fontFamily: AppFonts.montserrat,
+  );
+    static TextStyle font16mediumBlack = TextStyle(
+    fontSize:16.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+  );
+   static TextStyle font12LigthBlack = TextStyle(
+    fontSize:12.sp,
+    fontWeight: FontWeightHelper.ligth,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+  );
+  static TextStyle font20medium = TextStyle(
+    fontSize:20.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+  );
+      static TextStyle font16Regular = TextStyle(
+    fontSize:16.sp,
+    fontWeight: FontWeightHelper.regular,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+
+  );
+     static TextStyle font16Bold = TextStyle(
+    fontSize:16.sp,
+    fontWeight: FontWeightHelper.bold,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+
+  );
+  static TextStyle font12mediumBlack = TextStyle(
+    fontSize:12.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
+  );
+    static TextStyle font10regularBlack = TextStyle(
+    fontSize:10.sp,
+    fontWeight: FontWeightHelper.regular,
+    color: AppColors.blackColor,
+    fontFamily: AppFonts.montserrat,
   );
 }
